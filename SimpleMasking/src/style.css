@@ -1,0 +1,61 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body,#app{
+  width: 100%;
+  height: 100%;
+}
+
+#app{
+  position: relative;
+  overflow: hidden;
+}
+
+.mainContent{
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  position: absolute;
+  z-index: -1;
+}
+
+.loader{
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-family: 'Poppins', sans-serif;
+  position: absolute;
+}
+  
+.loader h1{
+  color: #242424;
+  font-weight: 600;
+}
+
+.mainContent img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#mainHead{
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -80%);
+  font-size: 72px;
+  color: black;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+}
+
+.mask{
+  overflow: hidden;
+}
